@@ -21,6 +21,16 @@ We tested 325 intraday futures strategy variants from 67 strategies on two years
 
 The 23 are candidates for prospective validation on new data. The evidence is preliminary, and 13 of the 23 never went through the stress tests. The list will be updated after six months.
 
+## Follow the research
+
+The 23 candidates are now being followed on new data. Updates and free tools are here:
+
+- Website: https://badredge.com
+- TradingView: https://www.tradingview.com/u/kh_badrr/
+- YouTube: https://www.youtube.com/@badredge
+- Instagram: https://www.instagram.com/badr_edge/
+- X: https://x.com/Badredge
+
 ## Files
 
 | File | Contents |
