@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this paper or dataset, please cite it as below."
+type: dataset
+title: "Do Profitable Backtests Survive? Evidence from 325 Futures Strategy Variants Across Ten Markets"
+authors:
+  - family-names: Badr
+    given-names: Khaled
+date-released: 2026-12-25
+version: "1.0"
+doi: 10.5281/zenodo.25633415
+license: CC-BY-NC-4.0
+url: "https://badredge.com/research/profitable-backtests/"
+keywords:
+  - futures trading
+  - day trading
+  - backtest overfitting
+  - data snooping
+  - multiple testing
+  - out-of-sample performance
+  - selection bias
