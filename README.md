@@ -1,8 +1,10 @@
-# Do Profitable Backtests Survive?
+# 325 backtests: 73.5% of the winners lost money on other years
 
-**Evidence from 325 Futures Strategy Variants Across Ten Markets**
+We ran 325 futures backtests on two years of data, and 147 made money. On the three years before, with the same rules, 108 of those 147 lost.
 
-Khaled Badr, working paper, 25 December 2026. Not peer reviewed.
+This is the paper and the full table of results, including the variants that failed.
+
+**Paper:** *Do Profitable Backtests Survive? Evidence from 325 Futures Strategy Variants Across Ten Markets*. Khaled Badr, working paper, 25 December 2026. Not peer reviewed.
 
 - Research page: https://badredge.com/research/profitable-backtests/
 - Zenodo: https://doi.org/10.5281/zenodo.25633415
